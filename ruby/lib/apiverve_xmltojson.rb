@@ -4,6 +4,6 @@ require_relative "apiverve_xmltojson/client"
 
 module APIVerve
   module Xmltojson
-    VERSION = "1.2.8"
+    VERSION = "1.2.9"
   end
 end
